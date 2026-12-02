@@ -132,30 +132,58 @@ title: Luis Enrique Loor Maspons
 
 <div class="collapsible">⚡ Technical Skills</div>
 <div class="content">
-  <div class="skills-grid">
-    <span class="skill-tag">Java 8 – 21</span>
-    <span class="skill-tag">Spring Boot</span>
-    <span class="skill-tag">Spring MVC</span>
-    <span class="skill-tag">Spring Batch</span>
-    <span class="skill-tag">Spring Security</span>
-    <span class="skill-tag">REST APIs</span>
-    <span class="skill-tag">Microservices</span>
-    <span class="skill-tag">Docker</span>
-    <span class="skill-tag">Kubernetes</span>
-    <span class="skill-tag">Maven</span>
-    <span class="skill-tag">Gradle</span>
-    <span class="skill-tag">Git</span>
-    <span class="skill-tag">CI/CD</span>
-    <span class="skill-tag">PostgreSQL</span>
-    <span class="skill-tag">MySQL</span>
-    <span class="skill-tag">Oracle</span>
-    <span class="skill-tag">Couchbase</span>
-    <span class="skill-tag">DB2</span>
-    <span class="skill-tag">Elasticsearch</span>
-    <span class="skill-tag">React</span>
-    <span class="skill-tag">Linux</span>
-    <span class="skill-tag">Hibernate</span>
-    <span class="skill-tag">JUnit</span>
+  <div class="skills-group">
+    <div class="skills-group-title">💻 Languages &amp; Frameworks</div>
+    <div class="skills-grid">
+      <span class="skill-tag">Java 8 – 21</span>
+      <span class="skill-tag">Spring Boot</span>
+      <span class="skill-tag">Spring MVC</span>
+      <span class="skill-tag">Spring Batch</span>
+      <span class="skill-tag">Spring Security</span>
+      <span class="skill-tag">REST APIs</span>
+      <span class="skill-tag">Microservices</span>
+      <span class="skill-tag">Hibernate</span>
+      <span class="skill-tag">JUnit</span>
+      <span class="skill-tag">React</span>
+    </div>
+  </div>
+
+  <div class="skills-group">
+    <div class="skills-group-title">🗄️ Relational Databases</div>
+    <div class="skills-grid">
+      <span class="skill-tag">PostgreSQL</span>
+      <span class="skill-tag">MySQL</span>
+      <span class="skill-tag">Oracle</span>
+      <span class="skill-tag">DB2</span>
+      <span class="skill-tag">SQL Server</span>
+      <span class="skill-tag">Sybase</span>
+      <span class="skill-tag">SQL</span>
+      <span class="skill-tag">Stored Procedures</span>
+      <span class="skill-tag">Data Modelling</span>
+    </div>
+  </div>
+
+  <div class="skills-group">
+    <div class="skills-group-title">📦 NoSQL &amp; Search</div>
+    <div class="skills-grid">
+      <span class="skill-tag">Couchbase</span>
+      <span class="skill-tag">Elasticsearch</span>
+      <span class="skill-tag">NoSQL Data Modelling</span>
+      <span class="skill-tag">Indexing &amp; Full-Text Search</span>
+    </div>
+  </div>
+
+  <div class="skills-group">
+    <div class="skills-group-title">⚙️ DevOps &amp; Tools</div>
+    <div class="skills-grid">
+      <span class="skill-tag">Docker</span>
+      <span class="skill-tag">Kubernetes</span>
+      <span class="skill-tag">Maven</span>
+      <span class="skill-tag">Gradle</span>
+      <span class="skill-tag">Git</span>
+      <span class="skill-tag">CI/CD</span>
+      <span class="skill-tag">Linux</span>
+    </div>
   </div>
 </div>
 
